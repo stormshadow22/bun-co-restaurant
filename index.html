@@ -1,0 +1,34 @@
+<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUN & CO. — Бургеры</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="hdr"><div class="wrap bar">
+<a href="#home" class="logo">BUN <span>&amp;</span> CO.</a>
+<nav class="nav" id="nav"><a href="#home">Главная</a><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a><button class="btn dark mob" data-cart>Заказать</button></nav>
+<div class="act"><button class="ic" data-cart aria-label="Корзина"><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4zM3 6h18M16 10a4 4 0 0 1-8 0"/></svg><i id="badge" hidden>0</i></button>
+<button class="btn dark desk" data-cart>Заказать</button>
+<button class="ic burger" id="burger" aria-label="Меню"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></div></header>
+<main>
+<section id="home" class="wrap hero"><div class="fade"><p class="eyebrow">Алматы · с 2024</p><h1>Бургеры, которые хочется повторить</h1><p class="lead">Свежие ингредиенты. Честный вкус. Ничего лишнего.</p>
+<div class="btns"><a href="#menu" class="btn dark">Посмотреть меню</a><a href="#delivery" class="btn line">Заказать доставку</a></div></div>
+<img class="hero-img" alt="Классический бургер" data-src="1568901346375-23c9450c58cd" data-w="1200"></section>
+<section class="wrap intro"><h2>Маленькая кухня, большое внимание</h2><p>BUN &amp; CO. — бургерная для тех, кто любит простые вещи, сделанные правильно: свежая булочка, хорошее мясо и соус, который мы варим сами.</p></section>
+<section class="wrap"><h2 class="h2">Популярное</h2><div class="pop" id="popular"></div></section>
+<section class="why"><div class="wrap cols3"><div><h3>Свежее каждый день</h3><p>Овощи и зелень приезжают утром.</p></div><div><h3>Готовим при вас</h3><p>Никаких заготовок под лампой — только на заказ.</p></div><div><h3>Свои соусы</h3><p>Рецептуры наших соусов — домашние.</p></div></div></section>
+<section class="wrap gallery"><img data-src="1568901346375-23c9450c58cd" data-w="600" alt=""><img data-src="1550547660-d9450f859349" data-w="600" alt="" class="tall"><img data-src="1573080496219-bb080dd4f877" data-w="600" alt=""><img data-src="1571091718767-18b5b1457add" data-w="600" alt="" class="tall"></section>
+<section id="menu" class="beige"><div class="wrap"><p class="eyebrow">Меню</p><h2 class="h2">Выберите своё</h2><div class="tabs" id="tabs"></div><div class="grid" id="grid"></div></div></section>
+<section id="about" class="wrap about"><img data-src="1550317138-10000687a72b" data-w="1000" alt="Кухня"><div><p class="eyebrow">О нас</p><h2 class="h2">Философия простоты</h2><ul class="list">
+<li><b>Свежие ингредиенты</b><span>Только сезонное и проверенное.</span></li><li><b>Качественное мясо</b><span>Говядина охлаждённая, не замороженная.</span></li><li><b>Свежая булочка</b><span>Печём каждое утро.</span></li><li><b>Домашние соусы</b><span>Готовим сами, небольшими партиями.</span></li><li><b>Готовим на заказ</b><span>Каждый бургер — после вашего заказа.</span></li></ul></div></section>
+<section id="delivery" class="beige"><div class="wrap"><p class="eyebrow">Доставка</p><h2 class="h2">Горячими до двери</h2>
+<div class="cols3 cards"><div><h3>Время</h3><p id="d-time"></p></div><div><h3>Бесплатно</h3><p id="d-free"></p></div><div><h3>Самовывоз</h3><p>Без наценки, готово за 15 минут</p></div></div>
+<ol class="steps"><li><b>1</b>Выберите блюда в меню</li><li><b>2</b>Укажите адрес и телефон</li><li><b>3</b>Получите заказ за 30–60 минут</li></ol>
+<p class="note" id="d-note"></p><button class="btn dark" data-cart>Оформить заказ</button></div></section>
+<section id="contacts" class="wrap contacts"><div><p class="eyebrow">Контакты</p><h2 class="h2">Приходите в гости</h2><ul class="clist">
+<li>📍 <span id="c-addr"></span></li><li>📞 <a id="c-phone"></a></li><li>🕘 Ежедневно, <span id="c-hours"></span></li><li>📷 <a id="c-insta" target="_blank" rel="noreferrer"></a></li></ul>
+<a id="c-wa" class="btn dark" target="_blank" rel="noreferrer">Написать в WhatsApp</a></div><div class="map">Здесь будет карта (Google / 2GIS)</div></section>
+</main>
+<footer class="foot">© <span id="yr"></span> BUN &amp; CO. Демонстрационный проект.</footer>
+<div class="ovl" id="modal" hidden><div class="modal" id="modal-box"></div></div>
+<div class="ovl" id="cart" hidden><aside class="drawer" id="cart-box"></aside></div>
+<button class="fab" id="fab" data-cart hidden><span>Корзина · <b id="fab-n">0</b></span><span id="fab-s"></span></button>
+<script src="script.js"></script></body></html>
